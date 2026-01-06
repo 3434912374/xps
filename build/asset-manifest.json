@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8bfc9e0d.css",
+    "main.js": "/static/js/main.22edf492.js",
+    "static/js/453.4a34684d.chunk.js": "/static/js/453.4a34684d.chunk.js",
+    "static/media/pj.png": "/static/media/pj.9372ac8a3156d5f1c033.png",
+    "static/media/xd.png": "/static/media/xd.e9ffd10aa4c61a2c63b6.png",
+    "static/media/xiexuan.png": "/static/media/xiexuan.f6ca3109ce077657f33f.png",
+    "static/media/rw.png": "/static/media/rw.f1d08034cd1ba92d8a59.png",
+    "static/media/pingjian2.png": "/static/media/pingjian2.8fdf0d5ada88f01ce434.png",
+    "static/media/hx.png": "/static/media/hx.fe7250afcecdf0525aa6.png",
+    "static/media/tj.png": "/static/media/tj.a95bd4857752b406a928.png",
+    "static/media/pinjain1.png": "/static/media/pinjain1.917d5a50fbc618d18cda.png",
+    "static/media/yz.png": "/static/media/yz.e537d09f1675f785ed1f.png",
+    "index.html": "/index.html",
+    "main.8bfc9e0d.css.map": "/static/css/main.8bfc9e0d.css.map",
+    "main.22edf492.js.map": "/static/js/main.22edf492.js.map",
+    "453.4a34684d.chunk.js.map": "/static/js/453.4a34684d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8bfc9e0d.css",
+    "static/js/main.22edf492.js"
+  ]
+}

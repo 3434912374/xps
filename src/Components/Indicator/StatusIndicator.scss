@@ -1,0 +1,140 @@
+// StatusIndicator.scss
+.status-indicator {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  // 在线状态 - 绿色
+  &.status-online {
+    .status-core {
+      background: linear-gradient(135deg, #10b981, #34d399);
+      box-shadow: 
+        0 0 15px rgba(16, 185, 129, 0.5),
+        inset 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+    
+    .status-pulse {
+      background: rgba(16, 185, 129, 0.3);
+      animation: pulse 2s infinite;
+    }
+    
+    &:hover {
+      .status-core {
+        transform: scale(1.1);
+        box-shadow: 
+          0 0 20px rgba(16, 185, 129, 0.7),
+          inset 0 0 10px rgba(255, 255, 255, 0.8);
+      }
+    }
+  }
+  
+  // 离线状态 - 灰色
+  &.status-offline {
+    .status-core {
+      background: linear-gradient(135deg, #9ca3af, #6b7280);
+      box-shadow: 
+        0 0 10px rgba(156, 163, 175, 0.3),
+        inset 0 0 6px rgba(255, 255, 255, 0.4);
+    }
+    
+    .status-pulse {
+      background: rgba(156, 163, 175, 0.2);
+      animation: none;
+      opacity: 0.5;
+    }
+    
+    &:hover {
+      .status-core {
+        transform: scale(1.05);
+        box-shadow: 
+          0 0 15px rgba(156, 163, 175, 0.4),
+          inset 0 0 8px rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+  
+  // 警告状态 - 黄色 (预留)
+  &.status-warning {
+    .status-core {
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      box-shadow: 
+        0 0 15px rgba(245, 158, 11, 0.5),
+        inset 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+    
+    .status-pulse {
+      background: rgba(245, 158, 11, 0.3);
+      animation: pulse 1.5s infinite;
+    }
+    
+    &:hover {
+      .status-core {
+        transform: scale(1.1);
+        box-shadow: 
+          0 0 20px rgba(245, 158, 11, 0.7),
+          inset 0 0 10px rgba(255, 255, 255, 0.8);
+      }
+    }
+  }
+  
+  // 错误状态 - 红色 (预留)
+  &.status-error {
+    .status-core {
+      background: linear-gradient(135deg, #ef4444, #f87171);
+      box-shadow: 
+        0 0 15px rgba(239, 68, 68, 0.5),
+        inset 0 0 8px rgba(255, 255, 255, 0.6);
+    }
+    
+    .status-pulse {
+      background: rgba(239, 68, 68, 0.3);
+      animation: pulse 1s infinite;
+    }
+    
+    &:hover {
+      .status-core {
+        transform: scale(1.1);
+        box-shadow: 
+          0 0 20px rgba(239, 68, 68, 0.7),
+          inset 0 0 10px rgba(255, 255, 255, 0.8);
+      }
+    }
+  }
+  
+  .status-core {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    transition: all 0.3s ease;
+  }
+  
+  .status-pulse {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    z-index: 1;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.7); 
+    filter: blur(3px); 
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+}

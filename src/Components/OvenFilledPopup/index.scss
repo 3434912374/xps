@@ -1,0 +1,15 @@
+.oven-filled-popup {
+  .info-box {
+    border: 3px solid #00FF00;
+    padding: 10px;
+    font-size: 16px;
+    font-family: "Microsoft YaHei", sans-serif;
+    display: flex;
+    justify-content: center; // 水平居中
+    align-items: center;     // 垂直居中
+    border-radius: 5px;
+    color: white;
+    height: 50px;           // 需要设定一个高度
+    text-align: center;      // 确保内部文本也水平居中
+  }
+}

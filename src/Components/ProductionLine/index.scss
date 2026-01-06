@@ -1,0 +1,331 @@
+.production-line-layout {
+  width: 1680px;
+  height: 240px;
+//   background: #5f5f5f4d;
+  border-radius: 15px;
+  margin: 0 auto;
+//   box-shadow: -1px 1px 12px rgba(136, 136, 136, 0.418);
+
+
+  .line-body {
+    height: 100px;
+    width: 1660px;
+    background-image: url("../../../assets/images/line.png");
+    background-size: 18%;
+    background-repeat: repeat-x;
+    z-index: 100;
+    top: -40px;
+    position: relative;
+    margin: 0 auto;
+  }
+
+  .equipment-position {
+  width: 1680px;
+  height: 150px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+
+    /* 所有设备统一往下挪动 */
+    .equipment-position-pj,
+    .equipment-position-tj,
+    .equipment-position-xd,
+    .equipment-position-hx,
+    .equipment-position-yz,
+    .equipment-position-rw,
+    .equipment-position-pinjian1,
+    .equipment-position-pinjian2,
+    .equipment-position-dianl {
+      margin-top: 20px; /* 往下挪动20px */
+    }
+    
+    .equipment-position-pj {
+      width: 120px;
+      height: 150px;
+      background-image: url("../../../assets/images/pj.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+      .equipment-light-border {
+        height: 120px;
+        width: 70px;
+        margin-top: 0PX;
+        margin-left: 15px;
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      
+      }
+
+      .equipment-light-border:hover {
+        box-shadow: 0 0 5px #3dbbec, 0 0 10px #3dbbec;
+
+      }
+    }
+
+    .equipment-position-tj {
+      width: 105px;
+      height: 150px;
+      background-image: url("../../../assets/images/tj.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+
+      .equipment-light-border {
+        height: 120px;
+        width: 78px;
+        margin-top: 0PX;
+        margin-left: 15px;
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .equipment-light-border:hover {
+        box-shadow: 0 0 5px #3dbbec, 0 0 10px #3dbbec;
+
+      }
+    }
+
+    .equipment-position-xd {
+      width: 127px;
+      height: 150px;
+      background-image: url("../../../assets/images/xd.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+      z-index: 999;
+
+      .equipment-light-border {
+        height: 120px;
+        width: 100px;
+        margin-top: 25PX;
+        margin-left: 15px;
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+
+    .equipment-position-hx {
+      width: 145px;
+      height: 150px;
+      background-image: url("../../../assets/images/hx.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+
+      .equipment-light-border {
+        height: 145px;
+        width: 140px;
+        margin-top: 2PX;
+        margin-left: 2px;
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+      }
+
+      .equipment-light-border:hover {
+        box-shadow: 0 0 10px #3dbbec, 0 0 20px #3dbbec;
+      }
+    }
+
+    .equipment-position-yz {
+      width: 67px;
+      height: 150px;
+      background-image: url("../../../assets/images/yz.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+      z-index: 900;
+    }
+
+
+    .equipment-position-rw {
+      width: 67px;
+      height: 150px;
+      background-image: url("../../../assets/images/rw.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+      z-index: 999;
+    }
+
+
+    .equipment-position-pinjian1 {
+      width: 45px;
+      height: 150px;
+      background-image: url("../../../assets/images/pinjain1.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+      z-index: 100;
+
+       // 添加品检1的悬停效果
+      .equipment-light-border {
+        height: 120px; // 根据你的内联样式调整
+        width: 27px; // 根据你的内联样式调整
+        margin-top: 5px; // 根据你的内联样式调整
+        margin-left: 7px; // 根据你的内联样式调整
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .equipment-light-border:hover {
+        box-shadow: 0 0 5px #3dbbec, 0 0 10px #3dbbec;
+      }
+    }
+
+
+
+    .equipment-position-pinjian2 {
+      width: 67px;
+      height: 150px;
+      background-image: url("../../../assets/images/pingjian2.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: 100% 100%;
+      position: absolute;
+    
+
+       // 添加品检2的悬停效果
+      .equipment-light-border {
+        height: 120px; // 根据你的内联样式调整
+        width: 57px; // 根据你的内联样式调整
+        margin-top: 5px; // 根据你的内联样式调整
+        margin-left: 5px; // 根据你的内联样式调整
+        border-radius: 4PX;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .equipment-light-border:hover {
+        box-shadow: 0 0 5px #3dbbec, 0 0 10px #3dbbec;
+      }
+    }
+
+    .equipment-position-xiexuan {
+      width: 35px;
+      height: 35px;
+      background-image: url("../../../assets/images/xiexuan.png");
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      position: absolute;
+      background-size: contain;
+      position: absolute;
+      z-index: 999;
+      top: 100px;
+      left: 70px;
+      pointer-events: none;
+      animation: equipmentPositionXiexuan 60s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+    @keyframes equipmentPositionXiexuan {
+      from {
+        left: 70px;
+      }
+
+      to {
+        left: 1680px;
+      }
+    }
+
+  }
+
+  .equipment-info {
+    width: 100px;
+    height: 30px;
+    background: #fff;
+    border-radius: 2px;
+    text-align: center;
+    line-height: 30px;
+  }
+
+
+}
+
+
+.popover-content {
+  height: 20px;
+
+}
+
+.equipment-error-border {
+  box-shadow: 0 0 10px red, 0 0 20px red !important;
+}
+
+.bottom-Card {
+  position: absolute;
+  top: 84%;
+  left: 17.2%;
+  height: 43px;
+  width: 284px;
+  color: white;
+  background: #3377ae;
+  border-radius: 2%;
+  text-align: center;
+  line-height: 45px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+/* 节拍弹窗样式 */
+.beattime-popover-content {
+  background-color: rgba(3, 3, 44, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #4a90e2;
+  color: white;
+  min-width: 200px;
+}
+
+.beattime-popover-content h4 {
+  margin: 0 0 10px 0;
+  color: #4a90e2;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.beattime-popover-content p {
+  margin: 5px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.beattime-popover-content p span {
+  color: #4a90e2;
+  font-weight: bold;
+}

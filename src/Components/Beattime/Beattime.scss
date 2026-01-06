@@ -1,0 +1,64 @@
+.beattime-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px; 
+}
+
+.beattime-item {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  background-color: #03032c;
+  padding: 8px 15px;
+  border-radius: 8px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+  text-align: center;
+  width: 80px;
+  min-width: 80px;
+  border: 2px solid white;
+  backdrop-filter: blur(5px);
+  cursor: pointer;
+}
+
+.beattime-item-target {
+  background-color: #4a90e2; 
+  border: 2px solid #4a90e2; 
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.5);
+}
+
+.beattime-item-real {
+  margin-top: 1px; 
+}
+
+.beattime-popover-content {
+  background-color: rgba(3, 3, 44, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #4a90e2;
+  color: white;
+  min-width: 200px;
+}
+
+.beattime-popover-content h4 {
+  margin: 0 0 10px 0;
+  color: #4a90e2;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.beattime-popover-content p {
+  margin: 5px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.beattime-popover-content p span {
+  color: #4a90e2;
+  font-weight: bold;
+}

@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+    
+}
+
+
+
+
+/* 简易CSS Reset - v1.0 */
+
+/* 重置所有元素的盒模型为border-box */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 重置body默认样式 */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  background: #bdbdbf;
+}
+
+/* 重置常用元素样式 */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 重置文本元素 */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 重置列表样式 */
+ul, ol {
+  padding-left: 1.5em;
+}
+
+ul {
+  list-style: none;
+}
+
+/* 重置表单元素 */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+/* 重置链接样式 */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 重置表格样式 */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* 重置按钮样式 */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+div,p,span,a {
+  margin:0;
+  padding:0
+
+}
+
+/* 媒体查询：针对移动端优化 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
